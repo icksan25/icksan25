@@ -1,16 +1,15 @@
-## Hi there 👋
+# Halo, Saya Icksan! 👋
 
-<!--
-**icksan25/icksan25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya adalah mahasiswa yang tertarik dengan **Machine Learning**.
+Saat ini sedang fokus membangun portofolio dan mempelajari teknologi baru.
 
-Here are some ideas to get you started:
+### 🚀 Bahasa & Tools
+- 🐍 **Python** (Data Science & AI)
+- 💻 **Git & GitHub** (Version Control)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Hubungi Saya
+- LinkedIn: (https://www.linkedin.com/in/darajatul-icksan-mujamil-2b5732237/)
+- Email: icksan0852@gmail.com
+
+---
+⭐️ *Terima kasih sudah mampir!*
